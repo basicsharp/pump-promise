@@ -1,3 +1,5 @@
+
+
 # pump-promise
 
 Promise-enhancing wrapper for [pump](https://github.com/mafintosh/pump).
@@ -19,7 +21,7 @@ var source = fs.createReadStream('/dev/random')
 var dest = fs.createWriteStream('/dev/null')
 
 pump(source, dest).then(function() {
-  console.log('pipe finished', err)
+  console.log('pipe finished')
 }).catch(function(err) {
   console.log('pipe error', err)
 });
